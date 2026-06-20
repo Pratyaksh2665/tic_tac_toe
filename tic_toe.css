@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #548687;
+    text-align: center;
+}
+
+.container {
+    height: 70vh; /* 70 vh here means 70% of the viewport height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.game {
+    height: 60vmin; /* 60 vmin here means 60% of the smaller dimension of the viewport (either width or height) */
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border:none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+    font-size: 7vmin;
+    font-weight: bold;
+    color: #fff;
+
+}
+#reset{
+    padding: 1rem;
+    font-size: 1.25rem;
+    border-radius: 0.5rem;
+    border: none;
+    background-color: #380909;
+    color: #bcd4d4; 
+    
+}
+#winner{
+    margin: 1rem;
+    font-size: 2rem;
+    color: #380909;
+}
